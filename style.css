@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.gg{
+    padding-left: 250px;
+    color: #767679;
+}
+.div1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 200px;
+}
+.div-text{
+    font-size: 25px;
+}
+.div-text button{
+    padding: 25px 100px;
+    background-color:#900B7B ;
+    color: white;
+    border: none;
+}
+.peggi{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding-left: 250px;
+}
